@@ -1,0 +1,6 @@
+{
+  "name": "ParcelTime",
+  "description": "Enterprise parcel receiving and scheduled doorstep delivery platform for Indian residential apartment societies.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
